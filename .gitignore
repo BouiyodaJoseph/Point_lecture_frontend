@@ -1,0 +1,14 @@
+# Dépendances
+node_modules/
+
+# Fichiers de build
+dist/
+.next/
+
+# Fichiers d'environnement
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
